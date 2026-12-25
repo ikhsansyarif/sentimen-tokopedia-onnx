@@ -1,0 +1,10 @@
+onnxruntime
+numpy
+streamlit
+pandas
+scikit-learn
+skl2onnx
+joblib
+matplotlib
+psutil
+plotly

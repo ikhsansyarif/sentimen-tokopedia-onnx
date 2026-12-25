@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+tokopedia_product_reviews_2025.csv
+.venv/

@@ -1,0 +1,63 @@
+{
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.11.9",
+  "n_test": 8235,
+  "model": {
+    "scikit-learn": {
+      "akurasi": 0.9854280510018215,
+      "balanced_acc": 0.8005264114027266,
+      "precision_neg": 0.4931506849315068,
+      "recall_neg": 0.6101694915254238,
+      "f1_neg": 0.5454545454545454,
+      "precision_pos": 0.9943132649276796,
+      "recall_pos": 0.9908833312800296,
+      "f1_pos": 0.9925953350610884
+    },
+    "ONNX": {
+      "akurasi": 0.9854280510018215,
+      "balanced_acc": 0.8005264114027266,
+      "precision_neg": 0.4931506849315068,
+      "recall_neg": 0.6101694915254238,
+      "f1_neg": 0.5454545454545454,
+      "precision_pos": 0.9943132649276796,
+      "recall_pos": 0.9908833312800296,
+      "f1_pos": 0.9925953350610884
+    }
+  },
+  "latensi_ms": {
+    "scikit-learn": {
+      "rata2": 0.6946213005576283,
+      "median": 0.6511500687338412,
+      "p95": 0.9157049877103418,
+      "maks": 1.4395000180229545
+    },
+    "ONNX": {
+      "rata2": 0.12676030001603067,
+      "median": 0.12009998317807913,
+      "p95": 0.1752350479364395,
+      "maks": 0.3205999964848161
+    }
+  },
+  "ram_mb": {
+    "scikit-learn": {
+      "total": 189.3,
+      "tambahan_model": 170.0
+    },
+    "ONNX": {
+      "total": 67.6,
+      "tambahan_model": 48.2
+    }
+  },
+  "konsistensi": {
+    "n": 50,
+    "label_sama": 50,
+    "prob_sama": 50,
+    "selisih_maks": 0.000500000000000056,
+    "waktu_desktop_ms": 1.5919999999999999,
+    "waktu_web_ms": 0.55
+  },
+  "ukuran_mb": {
+    "scikit-learn": 20.886212,
+    "ONNX": 2.80197
+  }
+}
