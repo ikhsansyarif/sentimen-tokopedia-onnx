@@ -10,6 +10,9 @@ Proyek UAS Kecerdasan Buatan (TIN7127), domain *Intelligent Business Process & P
 | --- | --- |
 | Ikhsan Syarif Hidayat | 24552010086 |
 | Wifa Asrianin Nabila | 24552010099 |
+| Vario Razan Nudhar | 24552010118 |
+| Ridho Alpana | 24552010125 |
+| Muhamad Miftahudin | 24552010116 |
 
 **Dosen pengampu:** Faridi, S.Kom., M.Kom.
 **Kampus:** Universitas Muhammadiyah Tangerang
@@ -35,13 +38,13 @@ Data uji: 8.235 ulasan yang tidak dipakai saat training.
 | Recall negatif | 0,610 | 0,610 |
 | F1 negatif | 0,545 | 0,545 |
 | F1 positif | 0,993 | 0,993 |
-| Ukuran file | 20,9 MB | **2,8 MB** |
-| Latensi rata-rata | 0,34 ms | **0,16 ms** |
-| RAM tambahan model | 190,7 MB | **52,5 MB** |
+| Ukuran file | 20,89 MB | **2,80 MB** |
+| Latensi rata-rata | 0,759 ms | **0,117 ms** |
+| Tambahan memori model | 170,2 MB | **48,0 MB** |
 
 Konversi ke ONNX tidak mengubah hasil prediksi (label sama 100%, selisih probabilitas maksimum 1,5e-7). Hasil web dan desktop identik pada 50 ulasan uji.
 
-Angka latensi dan RAM diukur di satu mesin. Jalankan `python uji_kinerja.py` untuk mengukur di perangkat Anda.
+Angka latensi dan memori diukur di satu laptop (ASUS TUF Gaming F15 FX507ZC4, Intel Core i5-12500H, RAM 8 GB, Windows, Python 3.11.9, hanya CPU). Jalankan `python uji_kinerja.py` untuk mengukur di perangkat Anda.
 
 ## Keterbatasan
 - Ulasan negatif hanya sekitar 1,4% dari data, sehingga recall negatif masih 61%. Data latih negatif diperbanyak 20x (oversampling) untuk mengurangi ketimpangan.
